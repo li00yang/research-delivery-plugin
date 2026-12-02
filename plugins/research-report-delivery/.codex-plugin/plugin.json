@@ -1,0 +1,11 @@
+{
+  "name": "research-report-delivery",
+  "version": "0.2.0",
+  "description": "Design consulting presentations, review research reports before delivery, and polish Chinese-language reports, slides, and workbooks.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Research Report Delivery",
+    "shortDescription": "Design decks, review research reports, and polish deliverables",
+    "category": "Productivity"
+  }
+}

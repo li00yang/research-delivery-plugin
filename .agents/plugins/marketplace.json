@@ -1,0 +1,20 @@
+{
+  "name": "research-delivery-team",
+  "interface": {
+    "displayName": "Research Delivery Team"
+  },
+  "plugins": [
+    {
+      "name": "research-report-delivery",
+      "source": {
+        "source": "local",
+        "path": "./plugins/research-report-delivery"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

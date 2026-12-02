@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Deliverable Editing"
+  short_description: "Polish Chinese reports and workbooks while preserving meaning"
+  default_prompt: "Use $research-deliverable-polish to refine this research report or Excel workbook. Remove stock wording and redundant explanations, preserve the facts and essential analytical definitions, and deliver a version ready to use."

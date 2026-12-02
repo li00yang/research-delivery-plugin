@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Report Preflight Review"
+  short_description: "Check report evidence, wording, and visuals page by page"
+  default_prompt: "Use $report-preflight-review to assess whether this report is ready for delivery. Leave the source files untouched and provide an HTML review with findings and recommended changes located on each affected page."

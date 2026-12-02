@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consulting Slide Design"
+  short_description: "Design five palettes and build the deck with the chosen colors"
+  default_prompt: "Use $consulting-slide-design to confirm my template and typefaces, then develop five palettes using the template's actual colors and current examples from Pantone or comparable sources. Wait for my selection before building the presentation."
